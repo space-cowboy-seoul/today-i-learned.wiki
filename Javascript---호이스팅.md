@@ -1,1 +1,1 @@
-Welcome to the today-i-learned wiki!
+호이스팅
