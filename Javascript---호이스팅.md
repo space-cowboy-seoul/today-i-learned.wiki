@@ -1,1 +1,1 @@
-호이스팅
+[테스팅 바로가기](https://github.com/space-cowboy-seoul/today-i-learned/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B81)
