@@ -19,4 +19,5 @@ https://medium.com/eightshapes-llc/light-dark-9f8ea42c9081
 CSS 의사 클래스 https://developer.mozilla.org/ko/docs/Web/CSS/Pseudo-classes          
 https://cloudfour.com/thinks/designing-button-states/             
 https://contrast-ratio.com/                                                       
+https://www.uiprep.com/blog/how-to-create-the-perfect-color-palette                    
 CSS에서 rem 단위 사용하기 https://blog.jeongtae.com/rem-%EA%B3%A0%EC%B0%B0                                
