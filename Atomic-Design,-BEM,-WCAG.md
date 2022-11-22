@@ -26,7 +26,7 @@
      
 
 ### WCAG
-
+* WCAG(Web Content Accessibility Guide) 2.1은 웹 콘텐츠를 보다 더 접근 가능하게 만들기 위한 광범위한 권장표준을 포함하고 있음.
 
 
 ### 참고 사이트
