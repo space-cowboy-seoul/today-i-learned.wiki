@@ -29,3 +29,4 @@ http://uxcss.com/wp/archives/15
 https://webclub.tistory.com/631                       
 https://codepen.io/cssinate/pen/KVdYjz                               
 https://uxdesign.cc/ui-cheat-sheet-dropdown-field-a30025c0f432                                                   
+https://css-tricks.com/striking-a-balance-between-native-and-custom-select-elements/                  
