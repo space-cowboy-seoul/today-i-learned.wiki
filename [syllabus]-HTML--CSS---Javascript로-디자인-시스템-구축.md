@@ -27,6 +27,7 @@ https://www.color-hex.com/
 https://contrast-grid.eightshapes.com/                                 
 https://lyft-colorbox.herokuapp.com/                            
 CSS에서 rem 단위 사용하기 https://blog.jeongtae.com/rem-%EA%B3%A0%EC%B0%B0        
+https://www.sitepoint.com/understanding-and-using-rem-units-in-css/                             
 http://uxcss.com/wp/archives/15                     
 https://webclub.tistory.com/631                       
 https://codepen.io/cssinate/pen/KVdYjz                               
