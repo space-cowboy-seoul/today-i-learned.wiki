@@ -25,11 +25,7 @@ https://contrast-ratio.com/
 https://www.uiprep.com/blog/how-to-create-the-perfect-color-palette                    
 https://www.color-hex.com/                              
 https://contrast-grid.eightshapes.com/                                 
-https://lyft-colorbox.herokuapp.com/                            
-CSS에서 rem 단위 사용하기 https://blog.jeongtae.com/rem-%EA%B3%A0%EC%B0%B0        
-https://www.sitepoint.com/understanding-and-using-rem-units-in-css/                             
-http://uxcss.com/wp/archives/15                     
-https://webclub.tistory.com/631                       
+https://lyft-colorbox.herokuapp.com/                                                
 https://codepen.io/cssinate/pen/KVdYjz                               
 https://uxdesign.cc/ui-cheat-sheet-dropdown-field-a30025c0f432                                                   
 https://css-tricks.com/striking-a-balance-between-native-and-custom-select-elements/                  
