@@ -14,3 +14,6 @@ https://www.daleseo.com/css-normalize-reset/
 ***
 ### CSS Normalize
 브라우저의 기본 스타일을 많이 활용하는 디자인 프로젝트에 적합하다. 리셋 계열 CSS를 대체하기 위해 등장한다. 노멀라이즈 계열 CSS는 브라우저 간 차이나 버그를 최소화하면서 유용한 브라우저의 기본 스타일을 최대한 활용한다는 점이 특징이다. 
+
+* 대중적으로 사용 https://necolas.github.io/normalize.css/          
+* React 프로젝트 https://github.com/sergeysova/styled-normalize    
