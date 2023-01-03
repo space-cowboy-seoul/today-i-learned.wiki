@@ -11,8 +11,8 @@ for (var i = 0; i < arr.length; i++) {
 
 arr.forEach(function(n) {
     if (n % 2 === 0) {
-        even.push(n)
-    }
+       even.push(n)
+   }
 })
 
 arr.forEach( (n) => { if (n % 2 === 0) even.push(n) })
@@ -43,5 +43,18 @@ arr.reduce((pre, val) => {
 },[])
 
 
+
+const students = [
+  { name: 'Quincy', grade: 96 },
+  { name: 'Jason', grade: 84 },
+  { name: 'Alexis', grade: 100 },
+  { name: 'Sam', grade: 65 },
+  { name: 'Katie', grade: 90 }
+];
+
+const studentGrades = students.filter(student => student.grade >= 90);
+return studentGrades; // [ { name: 'Quincy', grade: 96 }, { name: 'Alexis', grade: 100 }, { name: 'Katie', grade: 90 } ]
+
 https://www.w3schools.com/js/js_es5.asp                    
-https://velog.io/@decody/map-%EC%A0%95%EB%A6%AC                      
+https://velog.io/@decody/map-%EC%A0%95%EB%A6%AC      
+https://www.freecodecamp.org/news/javascript-map-reduce-and-filter-explained-with-examples/                                         
